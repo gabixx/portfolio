@@ -178,9 +178,14 @@
       <div class="vw-plugin-top-wrapper"></div>
     </div>
   </div>
-  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
   <script>
-    new window.VLibras.Widget("https://vlibras.gov.br/app");
+    // VLibras só carrega depois que a página termina de abrir (não atrasa a exibição)
+    window.addEventListener("load", function () {
+      var s = document.createElement("script");
+      s.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
+      s.onload = function () { new window.VLibras.Widget("https://vlibras.gov.br/app"); };
+      document.body.appendChild(s);
+    });
   </script>
 
   <main>
@@ -535,12 +540,7 @@
     <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
   </a>
 
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script>
-    (function () {
-      emailjs.init({ publicKey: "7lqtIyUnugq0NTJAx" });
-    })();
-  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer onload="emailjs.init({ publicKey: '7lqtIyUnugq0NTJAx' })"></script>
   <script src="/scripts.js?v=5" defer></script>
 </body>
 </html>
