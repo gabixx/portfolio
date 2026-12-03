@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X4144MXQTD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-X4144MXQTD');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criação de Sites em Piracicaba – SP | Lara Costa Web Designer</title>
+  <meta name="description" content="Criação de sites, landing pages e lojas virtuais para empresas de Piracicaba. SEO local e atendimento 100% online. Peça seu orçamento." />
+  <link rel="canonical" href="https://codedbylarac.com/cidades/piracicaba/" />
+
+  <meta property="og:title" content="Criação de Sites em Piracicaba – SP | Lara Costa Web Designer" />
+  <meta property="og:description" content="Criação de sites, landing pages e lojas virtuais para empresas de Piracicaba. SEO local e atendimento 100% online. Peça seu orçamento." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://codedbylarac.com/cidades/piracicaba/" />
+  <meta property="og:image" content="https://codedbylarac.com/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="geo.region" content="BR-SP" />
+  <meta name="geo.placename" content="Piracicaba" />
+  <meta name="format-detection" content="telephone=no, email=no, address=no" />
+
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=4" />
+  <link rel="icon" type="image/webp" href="/img/logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    /* Só o que é novo nas páginas de cidade; o resto vem do style.css do site */
+    .cl-wrap { max-width: 1100px; margin: 0 auto; }
+    .hero .highlight { white-space: nowrap; }
+    .cl-steps { background: #f8f6fd; }
+    .cl-steps .services-grid { grid-template-columns: repeat(4, 1fr); }
+    .cl-steps .service-card { padding: 28px 26px; }
+    .cl-steps .service-card h3 { font-size: 21px; }
+    .cl-step-text { margin-bottom: 0; }
+    .cl-faq { background: var(--white); padding: 90px 24px 100px; }
+    .cl-faq-title { margin-bottom: 40px; text-align: center; font-size: var(--section-title); font-weight: 900; letter-spacing: -0.03em; color: var(--ink); }
+    .cl-faq-list { max-width: 820px; margin: 0 auto; display: grid; gap: 14px; }
+    .cl-faq-item { background: #fff; border: 1px solid var(--card-border); border-radius: 18px; box-shadow: 0 10px 30px rgba(59, 42, 138, 0.04); transition: border-color .25s ease; }
+    .cl-faq-item[open] { border-color: #cdbdf0; }
+    .cl-faq-item summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 22px 26px; font-size: 18px; font-weight: 700; color: var(--ink); }
+    .cl-faq-item summary::-webkit-details-marker { display: none; }
+    .cl-faq-item summary::after { content: "+"; flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--lilac-soft); color: var(--violet-ink); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 500; transition: transform .25s ease; }
+    .cl-faq-item[open] summary::after { transform: rotate(45deg); }
+    .cl-faq-item p { padding: 0 26px 24px; font-size: 16px; line-height: 1.65; color: var(--muted); }
+    .cl-faq-cta { margin-top: 44px; text-align: center; }
+    .cl-faq-cta p { margin-bottom: 18px; font-size: 19px; font-weight: 700; color: var(--ink); }
+    .cl-cities { background: #f4f1fb; padding: 56px 24px; text-align: center; }
+    .cl-cities-title { margin-bottom: 22px; font-size: 22px; font-weight: 700; color: var(--ink); }
+    .cl-cities-list { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .cl-cities-list a { display: inline-flex; padding: 7px 16px; border-radius: var(--radius-pill); background: #fff; border: 1px solid var(--card-border); color: var(--violet-ink); font-size: 14px; font-weight: 500; text-decoration: none; transition: background-color .2s ease, color .2s ease; }
+    .cl-cities-list a:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+    @media (max-width: 1000px) { .cl-steps .services-grid { grid-template-columns: repeat(2, 1fr); max-width: 760px; } }
+    @media (max-width: 600px) {
+      .cl-steps .services-grid { grid-template-columns: 1fr; }
+      .hero .highlight { white-space: normal; }
+      .cl-faq { padding: 64px 16px 70px; }
+      .cl-faq-item summary { padding: 18px 20px; font-size: 16px; }
+      .cl-faq-item p { padding: 0 20px 20px; font-size: 15px; }
+    }
+  </style>
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://codedbylarac.com/cidades/piracicaba/#servico",
+    "name": "Criação de sites em Piracicaba",
+    "serviceType": "Criação de sites, lojas virtuais, SEO e Google Meu Negócio",
+    "description": "Criação de sites, landing pages e lojas virtuais para empresas de Piracicaba. SEO local e atendimento 100% online. Peça seu orçamento.",
+    "url": "https://codedbylarac.com/cidades/piracicaba/",
+    "provider": {
+      "@id": "https://codedbylarac.com/#business"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Piracicaba",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "São Paulo"
+      }
+    },
+    "availableChannel": {
+      "@type": "ServiceChannel",
+      "serviceUrl": "https://codedbylarac.com/cidades/piracicaba/",
+      "availableLanguage": "pt-BR"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Você atende empresas de Piracicaba mesmo sendo da Bahia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Todo o atendimento é online, por WhatsApp e videochamada, então a distância não faz diferença no prazo nem na qualidade do projeto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Meu site vai aparecer no Google em Piracicaba?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Todo site sai com a estrutura de SEO pronta para buscas locais. Junto com o Perfil da Empresa no Google otimizado, suas chances de aparecer para quem pesquisa na cidade aumentam bastante."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto custa um site?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Depende do tipo de projeto: landing page, site institucional ou loja virtual. Me chame no WhatsApp que eu envio um orçamento sob medida para o seu negócio."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Início",
+        "item": "https://codedbylarac.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Criação de sites em Piracicaba",
+        "item": "https://codedbylarac.com/cidades/piracicaba/"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="/" class="logo-text">Codedby<span>larac</span></a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="menu">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="/#sobremim">Sobre mim</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.%20Minha%20empresa%20%C3%A9%20de%20Piracicaba." target="_blank" rel="noopener" class="nav-cta">
+        Solicitar orçamento <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </nav>
+  </header>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script>
+    // VLibras só carrega depois que a página termina de abrir (não atrasa a exibição)
+    window.addEventListener("load", function () {
+      var s = document.createElement("script");
+      s.src = "https://vlibras.gov.br/app/vlibras-plugin.js";
+      s.onload = function () { new window.VLibras.Widget("https://vlibras.gov.br/app"); };
+      document.body.appendChild(s);
+    });
+  </script>
+
+  <main>
+    <div class="teste" id="teste">
+      <svg class="hero-bg" viewBox="0 0 1875 680" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g class="hero-blobs">
+          <path d="M0 250 C 170 225 335 320 372 462 C 402 575 378 640 330 680 L0 680 Z" fill="#efe9f9" />
+          <path d="M120 680 C 240 598 455 555 630 598 C 712 618 770 650 810 680 Z" fill="#f3effa" />
+          <path d="M1405 0 C 1460 72 1595 92 1700 142 C 1782 182 1832 232 1875 244 L1875 0 Z" fill="#efe8f9" />
+          <path d="M1610 0 C 1655 62 1760 112 1875 132 L1875 0 Z" fill="#e8dff7" />
+          <path d="M1480 680 C 1590 560 1755 470 1875 440 L1875 680 Z" fill="#f3effa" />
+        </g>
+        <g class="hero-lines" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round">
+          <path d="M0 16 C 215 32 300 182 342 322 C 392 500 482 600 660 614" />
+          <path d="M1240 680 C 1445 652 1578 602 1645 519 C 1720 402 1800 322 1875 284" />
+        </g>
+        <circle cx="292" cy="166" r="5" fill="#cbbcf3" />
+        <circle cx="1645" cy="519" r="7" fill="#a78bfa" />
+        <g class="hero-dots" fill="#ddd3f3"><circle cx="1650" cy="190" r="3.2" /><circle cx="1650" cy="217" r="3.2" /><circle cx="1650" cy="244" r="3.2" /><circle cx="1677" cy="190" r="3.2" /><circle cx="1677" cy="217" r="3.2" /><circle cx="1677" cy="244" r="3.2" /><circle cx="1704" cy="190" r="3.2" /><circle cx="1704" cy="217" r="3.2" /><circle cx="1704" cy="244" r="3.2" /></g>
+      </svg>
+      <div class="teste-inner">
+        <div class="call-to-action" id="home">
+          <section class="hero">
+            <h1>
+              Criação de sites em<br />
+              <span class="highlight">Piracicaba</span>
+            </h1>
+
+            <p class="hero-sub">Crio sites profissionais, rápidos e pensados para vender, para empresas e profissionais de Piracicaba, com atendimento 100% online e foco em aparecer no Google.</p>
+
+            <div class="hero-actions">
+              <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.%20Minha%20empresa%20%C3%A9%20de%20Piracicaba." target="_blank" rel="noopener" class="btn-cto btn-cto--primary">
+                Solicitar orçamento <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="#portfolio" class="btn-cto">Ver portfólio <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div class="marca-dagua" role="img" aria-label="@codedbylarac — Web Designer">
+      <div class="marquee-track" aria-hidden="true">
+        <div class="marquee-group"><span>@codedbylarac — Web Designer</span><span class="marquee-dot">✦</span><span>Atendimento online em Piracicaba – SP</span><span class="marquee-dot">✦</span><span>@codedbylarac — Web Designer</span><span class="marquee-dot">✦</span><span>Atendimento online em Piracicaba – SP</span><span class="marquee-dot">✦</span></div>
+        <div class="marquee-group"><span>@codedbylarac — Web Designer</span><span class="marquee-dot">✦</span><span>Atendimento online em Piracicaba – SP</span><span class="marquee-dot">✦</span><span>@codedbylarac — Web Designer</span><span class="marquee-dot">✦</span><span>Atendimento online em Piracicaba – SP</span><span class="marquee-dot">✦</span></div>
+      </div>
+    </div>
+
+    <section class="about" id="porque">
+      <div class="about-inner">
+        <div class="about-text reveal">
+          <span class="about-eyebrow">Piracicaba – SP</span>
+          <h2>
+            Piracicaba movimenta muito dinheiro
+            <span>e quem atende esse mercado precisa ser encontrado.</span>
+          </h2>
+              <p>Tradicional polo do agronegócio e da indústria, Piracicaba é referência em ciências agrárias no país.</p>
+              <p>O agronegócio gira toda a economia da cidade: comércio, revendas, clínicas, escritórios e prestadores de serviço. Produtores e famílias pesquisam no Google antes de contratar, e escolhem quem passa mais confiança.</p>
+              <p>Um site profissional coloca sua empresa nessa busca, mostra seus diferenciais com clareza e leva o cliente direto para o seu WhatsApp.</p>
+          <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.%20Minha%20empresa%20%C3%A9%20de%20Piracicaba." target="_blank" rel="noopener" class="about-btn">
+            Quero meu site <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="about-media reveal">
+          <svg class="about-curve" viewBox="0 0 810 700" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M28 700 C 2 575 52 452 112 352 C 168 230 300 32 455 14 C 572 2 660 118 670 262 C 676 340 662 392 655 430" fill="none" stroke="#b9a3ef" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <svg class="about-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <div class="about-photo">
+            <img src="/img/eu-novo.webp" alt="Lara Costa, web designer que atende empresas de Piracicaba – SP" width="750" height="900" loading="lazy" decoding="async" />
+          </div>
+          <div class="about-badge">
+            <svg class="about-badge-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <span>Atendimento online<br />Piracicaba – SP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+      <div class="portfolio">
+        <h2>Serviços para empresas de Piracicaba</h2>
+      </div>
+
+      <div class="services-grid stagger">
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                  <span class="service-num">01</span>
+                </div>
+                <h3>Criação de sites</h3>
+                <p class="service-text">Sites institucionais e landing pages para revendas, escritórios, clínicas, comércios e prestadores de serviço de Piracicaba.</p>
+                <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20cria%C3%A7%C3%A3o%20de%20site.%20Sou%20de%20Piracicaba." target="_blank" rel="noopener" class="service-btn">
+                  Quero meu site <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </article>
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>
+                  <span class="service-num">02</span>
+                </div>
+                <h3>Lojas virtuais</h3>
+                <p class="service-text">Lojas virtuais para vender em Piracicaba, na região e para todo o Brasil, com boa experiência de compra e pagamento online.</p>
+                <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20loja%20virtual.%20Sou%20de%20Piracicaba." target="_blank" rel="noopener" class="service-btn">
+                  Quero minha loja virtual <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </article>
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-icon"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></span>
+                  <span class="service-num">03</span>
+                </div>
+                <h3>SEO e otimização</h3>
+                <p class="service-text">SEO local para o seu site aparecer quando alguém pesquisa “seu serviço em Piracicaba”, à frente da concorrência.</p>
+                <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20otimizar%20meu%20site%20%28SEO%29.%20Sou%20de%20Piracicaba." target="_blank" rel="noopener" class="service-btn">
+                  Quero otimizar meu site <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </article>
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                  <span class="service-num">04</span>
+                </div>
+                <h3>Google Meu Negócio</h3>
+                <p class="service-text">Perfil da Empresa no Google otimizado para aparecer no mapa de Piracicaba com fotos, horários, avaliações e contato.</p>
+                <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20destacar%20minha%20empresa%20no%20Google.%20Sou%20de%20Piracicaba." target="_blank" rel="noopener" class="service-btn">
+                  Quero destacar minha empresa no Google <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </article>
+      </div>
+    </section>
+
+    <section class="servicos cl-steps" id="como-funciona">
+      <div class="portfolio">
+        <h2>Atendimento 100% online</h2>
+      </div>
+      <p class="hero-sub" style="margin-top:-24px">A distância não é problema: a gente conversa por WhatsApp e videochamada, você acompanha cada etapa e aprova tudo antes de o site ir ao ar.</p>
+
+      <div class="services-grid stagger">
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-num">01</span>
+                </div>
+                <h3>Conversa inicial</h3>
+                <p class="service-text cl-step-text">Pelo WhatsApp ou por videochamada, entendo seu negócio, seu público e o que você espera do site.</p>
+              </article>
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-num">02</span>
+                </div>
+                <h3>Proposta e orçamento</h3>
+                <p class="service-text cl-step-text">Você recebe uma proposta clara, com o que será entregue, o prazo e o investimento.</p>
+              </article>
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-num">03</span>
+                </div>
+                <h3>Layout e aprovação</h3>
+                <p class="service-text cl-step-text">Crio o visual do site e você aprova cada detalhe antes de qualquer página ir ao ar.</p>
+              </article>
+              <article class="service-card reveal">
+                <div class="service-top">
+                  <span class="service-num">04</span>
+                </div>
+                <h3>Publicação e Google</h3>
+                <p class="service-text cl-step-text">Desenvolvo, otimizo para buscas em Piracicaba e região e publico o site pronto para receber clientes.</p>
+              </article>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <div class="portfolio-header reveal">
+        <h2>Portfólio</h2>
+      </div>
+
+      <div class="proj-grid stagger">
+            <a class="proj-card reveal" href="https://rafaelgontijo.com.br/" target="_blank" rel="noopener">
+              <svg class="proj-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+              <div class="proj-info">
+                <span class="proj-num">01</span>
+                <h3>Rafael Gontijo</h3>
+                <p>Web design e desenvolvimento Front-End.</p>
+                <span class="proj-cta">Ver projeto <span class="proj-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span>
+              </div>
+              <div class="laptop" aria-hidden="true">
+                <div class="laptop-screen"><img src="/img/proj-rafaelgontijo.webp" alt="Página inicial do site do Dr. Rafael Gontijo" loading="lazy" decoding="async" width="960" height="600" /></div>
+                <div class="laptop-base"></div>
+              </div>
+            </a>
+            <a class="proj-card reveal" href="https://m47su.github.io/codeup/index.html" target="_blank" rel="noopener">
+              <svg class="proj-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+              <div class="proj-info">
+                <span class="proj-num">02</span>
+                <h3>CodeUp</h3>
+                <p>Web design e desenvolvimento Front-End.</p>
+                <span class="proj-cta">Ver projeto <span class="proj-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span>
+              </div>
+              <div class="laptop" aria-hidden="true">
+                <div class="laptop-screen"><img src="/img/proj-codeup.webp" alt="Página inicial do site CodeUp" loading="lazy" decoding="async" width="960" height="600" /></div>
+                <div class="laptop-base"></div>
+              </div>
+            </a>
+            <a class="proj-card reveal" href="https://chopanaodjango.github.io/multiversidade-mae-preta/" target="_blank" rel="noopener">
+              <svg class="proj-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+              <div class="proj-info">
+                <span class="proj-num">03</span>
+                <h3>Multiversidade</h3>
+                <p>Web design e desenvolvimento Front-End.</p>
+                <span class="proj-cta">Ver projeto <span class="proj-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span>
+              </div>
+              <div class="laptop" aria-hidden="true">
+                <div class="laptop-screen"><img src="/img/proj-multiversidade.webp" alt="Página inicial do site Multiversidade dos Povos da Terra de Mãe Preta" loading="lazy" decoding="async" width="960" height="600" /></div>
+                <div class="laptop-base"></div>
+              </div>
+            </a>
+            <a class="proj-card reveal" href="/">
+              <svg class="proj-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+              <div class="proj-info">
+                <span class="proj-num">04</span>
+                <h3>Meu Portfólio</h3>
+                <p>Web design e desenvolvimento Front-End.</p>
+                <span class="proj-cta">Ver projeto <span class="proj-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span>
+              </div>
+              <div class="laptop" aria-hidden="true">
+                <div class="laptop-screen"><img src="/img/proj-portfolio.webp" alt="Página inicial do site Codedbylarac" loading="lazy" decoding="async" width="960" height="600" /></div>
+                <div class="laptop-base"></div>
+              </div>
+            </a>
+            <a class="proj-card reveal" href="https://m47su.github.io/biblioteca-online/home.html" target="_blank" rel="noopener">
+              <svg class="proj-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 L13.8 8.2 L21 12 L13.8 15.8 L12 23 L10.2 15.8 L3 12 L10.2 8.2 Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+              <div class="proj-info">
+                <span class="proj-num">05</span>
+                <h3>Biblioteca Online</h3>
+                <p>Web design e desenvolvimento Front-End.</p>
+                <span class="proj-cta">Ver projeto <span class="proj-arrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span></span>
+              </div>
+              <div class="laptop" aria-hidden="true">
+                <div class="laptop-screen"><img src="/img/proj-biblioteca.webp" alt="Página inicial do site Biblioteca Online" loading="lazy" decoding="async" width="960" height="600" /></div>
+                <div class="laptop-base"></div>
+              </div>
+            </a>
+      </div>
+    </section>
+
+    <section class="cl-faq" id="perguntas">
+      <h2 class="cl-faq-title reveal">Perguntas frequentes</h2>
+      <div class="cl-faq-list">
+            <details class="cl-faq-item reveal">
+              <summary>Você atende empresas de Piracicaba mesmo sendo da Bahia?</summary>
+              <p>Sim. Todo o atendimento é online, por WhatsApp e videochamada, então a distância não faz diferença no prazo nem na qualidade do projeto.</p>
+            </details>
+            <details class="cl-faq-item reveal">
+              <summary>Meu site vai aparecer no Google em Piracicaba?</summary>
+              <p>Todo site sai com a estrutura de SEO pronta para buscas locais. Junto com o Perfil da Empresa no Google otimizado, suas chances de aparecer para quem pesquisa na cidade aumentam bastante.</p>
+            </details>
+            <details class="cl-faq-item reveal">
+              <summary>Quanto custa um site?</summary>
+              <p>Depende do tipo de projeto: landing page, site institucional ou loja virtual. Me chame no WhatsApp que eu envio um orçamento sob medida para o seu negócio.</p>
+            </details>
+      </div>
+      <div class="cl-faq-cta reveal">
+        <p>Pronto para colocar seu negócio de Piracicaba no Google?</p>
+        <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.%20Minha%20empresa%20%C3%A9%20de%20Piracicaba." target="_blank" rel="noopener" class="about-btn">Falar com a Lara no WhatsApp <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+        <section class="cl-cities" aria-labelledby="cl-cities-title">
+          <div class="cl-wrap">
+            <h2 id="cl-cities-title" class="cl-cities-title">Também atendo em São Paulo</h2>
+            <ul class="cl-cities-list">
+              <li><a href="/cidades/ribeirao-preto/">Ribeirão Preto – SP</a></li>
+              <li><a href="/cidades/campinas/">Campinas – SP</a></li>
+              <li><a href="/cidades/sorocaba/">Sorocaba – SP</a></li>
+              <li><a href="/cidades/sao-jose-do-rio-preto/">São José do Rio Preto – SP</a></li>
+              <li><a href="/cidades/bauru/">Bauru – SP</a></li>
+              <li><a href="/cidades/jundiai/">Jundiaí – SP</a></li>
+              <li><a href="/cidades/">Ver todas as cidades</a></li>
+            </ul>
+          </div>
+        </section>
+
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="footer-bar"></div>
+
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div class="footer-info">
+          <h2>Contato</h2>
+
+          <p>
+            Pronto para tirar sua ideia do papel? Entre em contato pelo e-mail
+            <a href="mailto:laracostadev@gmail.com">laracostadev@gmail.com</a>
+          </p>
+
+          <p>Se preferir, preencha o formulário e vamos dar o próximo passo.</p>
+
+          <div class="social">
+            <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.%20Minha%20empresa%20%C3%A9%20de%20Piracicaba." target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/codedbylarac" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/lara-costa-176257301/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row two">
+            <input type="text" name="from_name" placeholder="Nome" required />
+            <span class="error-text">Informe seu nome</span>
+            <input type="tel" name="phone" placeholder="Telefone" />
+            <span class="error-text">Informe um telefone válido</span>
+          </div>
+
+          <div class="form-row">
+            <input type="email" name="reply_to" placeholder="E-mail" required />
+            <span class="error-text">Informe um e-mail válido</span>
+          </div>
+
+          <div class="form-row">
+            <textarea name="message" rows="6" placeholder="Digite sua mensagem aqui..." required></textarea>
+            <span class="error-text">Digite sua mensagem</span>
+          </div>
+          <div class="g-recaptcha" data-sitekey="6LcTQVYsAAAAAAn_V-yVyP4hFGvbAXi1UFz9tWPO"></div>
+          <button type="submit" class="btn-submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Copyright © <span id="ano">2026</span> Todos os direitos reservados - Lara Costa</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5575981184178?text=Ol%C3%A1%2C%20Lara%21%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento.%20Minha%20empresa%20%C3%A9%20de%20Piracicaba." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer onload="emailjs.init({ publicKey: '7lqtIyUnugq0NTJAx' })"></script>
+  <script src="/scripts.js?v=5" defer></script>
+</body>
+</html>
